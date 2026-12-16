@@ -190,6 +190,22 @@ export const de: ContentTranslation = {
         'Seiten des generierten PDF-Katalogs mit QR-Codes',
       ],
     },
+    'royal-swiss-city': {
+      tagline: 'Vertriebswebsite für eine geschlossene Wohnanlage am Fluss in Lahore',
+      category: 'Web · Immobilien · In Entwicklung',
+      team: 'Kundenprojekt, in Entwicklung',
+      summary:
+        'Eine Vertriebswebsite für Royal Swiss City, ein geplantes Wohn- und Gewerbequartier an der Ravi Riverfront in Lahore: Bauträger, Stadt, Lage, Zahlungspläne für Grundstücke und ein Anfrageformular an einem Ort.',
+      problem:
+        'Käufer möchten ein Projekt vor dem offiziellen Start verstehen, Grundstücksgrößen und Ratenpläne vergleichen und das Vertriebsteam schnell erreichen, meist vom Smartphone aus.',
+      built: [
+        'Seiten zu Bauträger, Stadt, Lage, Zahlungsplänen, häufigen Fragen und einer Galerie.',
+        'Ein Anfrageformular mit Auswahl der Grundstücksgröße sowie Anruf, WhatsApp, E-Mail und Wegbeschreibung mit einem Fingertipp.',
+        'Eine filterbare Liste früherer Projekte des Bauträgers und ein Zahlungsplan zum Herunterladen.',
+      ],
+      results: [],
+      imageAlts: [],
+    },
     edenbridge: {
       tagline: 'Responsive, SEO-optimierte Website für eine Schule in Pakistan',
       category: 'Web · WordPress',

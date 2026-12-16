@@ -239,6 +239,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'royal-swiss-city',
+    title: 'Royal Swiss City',
+    tagline: 'Sales website for a gated riverfront community in Lahore',
+    category: 'Web · Real estate · In progress',
+    period: 'Dec 2026 – Present',
+    team: 'Client project, in development',
+    featured: false,
+    summary:
+      "A sales website for Royal Swiss City, a master-planned residential and commercial community on Lahore's Ravi Riverfront: the developer, the city, its location, plot payment plans and an enquiry form in one place.",
+    problem:
+      'Buyers need to understand a pre-launch project, compare plot sizes and instalment plans, and reach the sales team quickly, mostly from a phone.',
+    built: [
+      'Pages for the developer, the city, its location, payment plans, FAQs and a gallery.',
+      'A plot enquiry form with plot-size selection, plus one-tap call, WhatsApp, email and map directions.',
+      "A filterable list of the developer's past projects and a downloadable payment plan.",
+    ],
+    results: [],
+    stack: ['Next.js', 'React', 'Responsive design', 'Vercel'],
+    links: { live: 'https://royalswisscity.vercel.app' },
+    images: [],
+  },
+  {
     slug: 'edenbridge',
     title: 'Edenbridge Grammar School',
     tagline: 'Responsive, SEO-optimised website for a school in Pakistan',

@@ -189,6 +189,22 @@ export const nl: ContentTranslation = {
         "Pagina's van de gegenereerde PDF-catalogus met QR-codes",
       ],
     },
+    'royal-swiss-city': {
+      tagline: 'Verkoopwebsite voor een afgesloten woonwijk aan de rivier in Lahore',
+      category: 'Web · Vastgoed · In ontwikkeling',
+      team: 'Klantproject, in ontwikkeling',
+      summary:
+        'Een verkoopwebsite voor Royal Swiss City, een gepland woon- en bedrijfsgebied aan de Ravi Riverfront in Lahore: de ontwikkelaar, de stad, de locatie, betalingsplannen voor kavels en een aanvraagformulier op één plek.',
+      problem:
+        'Kopers willen een project in de pre-launchfase begrijpen, kavelmaten en afbetalingsplannen vergelijken en snel het verkoopteam bereiken, meestal vanaf hun telefoon.',
+      built: [
+        "Pagina's over de ontwikkelaar, de stad, de locatie, betalingsplannen, veelgestelde vragen en een galerij.",
+        'Een aanvraagformulier voor kavels met keuze van kavelmaat, plus bellen, WhatsApp, e-mail en routebeschrijving met één tik.',
+        'Een filterbare lijst met eerdere projecten van de ontwikkelaar en een downloadbaar betalingsplan.',
+      ],
+      results: [],
+      imageAlts: [],
+    },
     edenbridge: {
       tagline: 'Responsieve, SEO-geoptimaliseerde website voor een school in Pakistan',
       category: 'Web · WordPress',
