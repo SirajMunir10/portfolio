@@ -181,6 +181,63 @@ export const projects: Project[] = [
     images: [],
   },
   {
+    slug: 'royal-swiss-city',
+    title: 'Royal Swiss City',
+    tagline: 'Sales website for a gated riverfront community in Lahore',
+    category: 'Web · Real estate · In progress',
+    period: 'Dec 2026 – Present',
+    team: 'Client project, in development',
+    featured: true,
+    summary:
+      "A sales website for Royal Swiss City, a master-planned residential and commercial community on Lahore's Ravi Riverfront: the developer, the city, its location, plot payment plans and an enquiry form in one place.",
+    problem:
+      'Buyers need to understand a pre-launch project, compare plot sizes and instalment plans, and reach the sales team quickly, mostly from a phone.',
+    built: [
+      'Pages for the developer, the city, its location, payment plans and FAQs.',
+      'A plot enquiry form with plot-size selection, plus one-tap call, WhatsApp, email and map directions.',
+      "A filterable list of the developer's past projects and a downloadable payment plan.",
+    ],
+    results: [
+      { value: '10', label: 'pages live so far' },
+      { value: '84', label: 'developer projects, filterable by sector' },
+      { value: '2', label: 'plot sizes with full payment schedules' },
+    ],
+    stack: ['Next.js', 'React', 'Responsive design', 'Vercel'],
+    links: { live: 'https://royalswisscity.vercel.app' },
+    images: [
+      {
+        src: '/images/projects/royal-swiss-city/home-desktop.jpg',
+        alt: 'Royal Swiss City home page',
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/royal-swiss-city/city-desktop.jpg',
+        alt: 'Royal Swiss City page about the riverfront community',
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/royal-swiss-city/payment-plan-desktop.jpg',
+        alt: 'Payment plan with a plot-size switch and the instalment schedule',
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/royal-swiss-city/enquiry-desktop.jpg',
+        alt: 'Enquiry form next to direct contact details for the sales office',
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/royal-swiss-city/mobile-screens.jpg',
+        alt: 'Royal Swiss City pages on phones',
+        width: 1600,
+        height: 1110,
+      },
+    ],
+  },
+  {
     slug: 'al-safwa',
     title: 'Al Safwa Fabrics',
     tagline: 'Mobile-first B2B catalogue and inquiry website for a fabric supplier',
@@ -237,28 +294,6 @@ export const projects: Project[] = [
         height: 582,
       },
     ],
-  },
-  {
-    slug: 'royal-swiss-city',
-    title: 'Royal Swiss City',
-    tagline: 'Sales website for a gated riverfront community in Lahore',
-    category: 'Web · Real estate · In progress',
-    period: 'Dec 2026 – Present',
-    team: 'Client project, in development',
-    featured: false,
-    summary:
-      "A sales website for Royal Swiss City, a master-planned residential and commercial community on Lahore's Ravi Riverfront: the developer, the city, its location, plot payment plans and an enquiry form in one place.",
-    problem:
-      'Buyers need to understand a pre-launch project, compare plot sizes and instalment plans, and reach the sales team quickly, mostly from a phone.',
-    built: [
-      'Pages for the developer, the city, its location, payment plans, FAQs and a gallery.',
-      'A plot enquiry form with plot-size selection, plus one-tap call, WhatsApp, email and map directions.',
-      "A filterable list of the developer's past projects and a downloadable payment plan.",
-    ],
-    results: [],
-    stack: ['Next.js', 'React', 'Responsive design', 'Vercel'],
-    links: { live: 'https://royalswisscity.vercel.app' },
-    images: [],
   },
   {
     slug: 'edenbridge',

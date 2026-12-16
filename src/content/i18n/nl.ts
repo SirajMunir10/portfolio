@@ -198,12 +198,18 @@ export const nl: ContentTranslation = {
       problem:
         'Kopers willen een project in de pre-launchfase begrijpen, kavelmaten en afbetalingsplannen vergelijken en snel het verkoopteam bereiken, meestal vanaf hun telefoon.',
       built: [
-        "Pagina's over de ontwikkelaar, de stad, de locatie, betalingsplannen, veelgestelde vragen en een galerij.",
+        "Pagina's over de ontwikkelaar, de stad, de locatie, betalingsplannen en veelgestelde vragen.",
         'Een aanvraagformulier voor kavels met keuze van kavelmaat, plus bellen, WhatsApp, e-mail en routebeschrijving met één tik.',
         'Een filterbare lijst met eerdere projecten van de ontwikkelaar en een downloadbaar betalingsplan.',
       ],
-      results: [],
-      imageAlts: [],
+      results: ["pagina's nu live", 'projecten van de ontwikkelaar, filterbaar per sector', 'kavelmaten met volledig betalingsschema'],
+      imageAlts: [
+        'Homepagina van Royal Swiss City',
+        'Pagina van Royal Swiss City over de woonwijk aan de rivier',
+        'Betalingsplan met keuze van kavelmaat en het afbetalingsschema',
+        'Aanvraagformulier naast de directe contactgegevens van het verkoopkantoor',
+        "Pagina's van Royal Swiss City op telefoons",
+      ],
     },
     edenbridge: {
       tagline: 'Responsieve, SEO-geoptimaliseerde website voor een school in Pakistan',
